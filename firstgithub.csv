@@ -1,0 +1,13 @@
+Date,Region,Country,Category,Product,SalesPerson,Units,UnitPrice,Cost
+2026-01-05,North,United States,Technology,Laptop,Emma Wilson,12,1200,900
+2026-01-12,South,United States,Furniture,Office Chair,James Brown,18,250,180
+2026-01-18,West,Canada,Office Supplies,Printer Paper,Liam Davis,80,12,7
+2026-02-02,East,United Kingdom,Technology,Monitor,Olivia Smith,15,350,240
+2026-02-10,South,Australia,Furniture,Desk,Noah Johnson,10,700,480
+2026-02-21,North,Germany,Technology,Tablet,Sophia Martinez,20,600,410
+2026-03-04,West,France,Office Supplies,Notebook,Lucas Garcia,150,8,4
+2026-03-11,East,India,Technology,Keyboard,Ethan Anderson,35,80,50
+2026-03-19,South,Brazil,Furniture,Bookshelf,Ava Thomas,8,450,300
+2026-04-03,North,Japan,Technology,Smartphone,Mia Hernandez,25,800,560
+2026-04-16,West,Canada,Office Supplies,Whiteboard,William Lee,14,180,110
+2026-04-28,East,United Kingdom,Furniture,Desk Lamp,Charlotte Clark,22,95,55
